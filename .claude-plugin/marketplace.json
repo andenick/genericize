@@ -1,0 +1,14 @@
+{
+  "description": "Turn private skills, commands and scripts into clean, shareable plugin packages and keep a family of generated repositories on one version with privacy, lockstep and currency checks. Part of the Arcanum suite of Claude Code plugins.",
+  "name": "genericize",
+  "owner": {
+    "name": "Arcanum suite maintainers"
+  },
+  "plugins": [
+    {
+      "description": "Turn private skills, commands and scripts into clean, shareable plugin packages and keep a family of generated repositories on one version with privacy, lockstep and currency checks.",
+      "name": "genericize",
+      "source": "./plugins/genericize"
+    }
+  ]
+}
